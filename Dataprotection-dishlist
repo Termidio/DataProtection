@@ -1,0 +1,68 @@
+# Datenschutzerklärung – Dishlist
+
+**Letzte Aktualisierung: 18. Juli 2026**
+
+Diese Datenschutzerklärung beschreibt, wie deine Daten verarbeitet werden, wenn du die mobile App **Dishlist** (nachfolgend „App“) nutzt.
+
+---
+
+## 1. Verantwortlicher
+Verantwortlich für die Datenverarbeitung in dieser App ist:
+* **Entwickler:** Jump889
+* **Kontakt:** dishllist.backlight717@passinbox.com
+
+---
+
+## 2. Grundsätze der Datenverarbeitung
+* **Keine Registrierung mit Klarnamen:** Du kannst die App ohne die Angabe von persönlichen Daten wie Name, E-Mail-Adresse oder Telefonnummer nutzen.
+* **Keine Werbe-Tracker:** In dieser App ist keine kommerzielle Werbung und kein Tracking-Netzwerk integriert.
+* **Synchronisation:** Um die Synchronisation von Rezepten in einer kleinen Gruppe (z. B. Familie/WG mit bis zu 4 Mitgliedern) zu ermöglichen, werden Online-Dienste von Google Firebase genutzt.
+
+---
+
+## 3. Erhobene und verarbeitete Daten
+
+### 3.1 Lokale Daten (auf deinem Gerät)
+* Rezepte (Titel, Zutaten, Bilder, Zubereitungsschritte)
+* Filter- und Sortiereinstellungen (z. B. zuletzt gekocht, Favoriten)
+* Diese Daten werden primär lokal in einer geschützten App-Datenbank auf deinem Gerät gespeichert.
+
+### 3.2 Online-Synchronisationsdaten (Google Firebase)
+Wenn du die Synchronisationsfunktion nutzt, werden folgende Daten verarbeitet und an die Server von Google Firebase (Google LLC, USA) übertragen:
+1. **Pseudonyme Benutzer-ID:** Bei der Nutzung der App wird automatisch ein anonymer Account erstellt (Firebase Anonymous Authentication). Hierbei wird eine zufällige ID generiert, die keine Rückschlüsse auf deine reale Identität zulässt.
+2. **Rezeptdaten:** Die von dir eingetragenen Rezepte (Texte, ggf. hochgeladene Bilder) werden in der Firebase Cloud Firestore Datenbank gespeichert, damit deine Gruppenmitglieder darauf zugreifen können.
+
+---
+
+## 4. Zweck und Rechtsgrundlage der Verarbeitung
+* **Vertragserfüllung & App-Funktionalität (Art. 6 Abs. 1 lit. b DSGVO):** Die Speicherung und Synchronisation der Rezepte erfolgt ausschließlich zur Erbringung der Kernfunktion der App (gemeinsame Rezeptverwaltung).
+
+---
+
+## 5. Empfänger der Daten & Drittlandübermittlung
+* Die Rezeptdaten und die anonyme Benutzer-ID werden an Server von **Google Firebase** übertragen. 
+* Google verarbeitet die Daten in unserem Auftrag (Auftragsverarbeitung). Da Server von Google auch in den USA stehen können, werden geeignete Garantien (wie die EU-Standardvertragsklauseln) vereinbart, um ein angemessenes Datenschutzniveau zu gewährleisten.
+
+---
+
+## 6. Speicherdauer
+* **Lokale Daten:** Bleiben auf deinem Gerät gespeichert, bis du die App deinstallierst oder die Daten in den Systemeinstellungen deines Betriebssystems manuell löschst.
+* **Synchronisierte Daten:** Bleiben in der Online-Datenbank gespeichert, solange die Gruppe existiert oder bis du die Rezepte in der App löschst.
+
+---
+
+## 7. Deine Rechte (DSGVO)
+Du hast das Recht:
+* Auskunft über deine verarbeiteten Daten zu verlangen.
+* Die Berichtigung oder Löschung deiner Daten zu fordern.
+* Die Einschränkung der Verarbeitung zu verlangen.
+* Der Verarbeitung deiner Daten zu widersprechen.
+
+Da wir keine E-Mail-Adressen oder Namen erheben, ist uns eine Zuordnung von Daten im Cloud-Speicher zu deiner Person in der Regel nur möglich, wenn du uns deine in der App generierte anonyme Benutzer-ID mitteilst.
+
+---
+
+## 8. App-Berechtigungen
+Die App benötigt folgende Berechtigungen auf deinem Gerät:
+* **Internetzugriff:** Erforderlich, um Rezepte mit deiner Gruppe über Firebase zu synchronisieren.
+* **Kamera / Galerie-Zugriff (optional):** Nur erforderlich, wenn du Fotos von Rezepten direkt aufnehmen oder aus deiner Galerie hochladen möchtest.
