@@ -1,1 +1,77 @@
+DATENSCHUTZERKLÄRUNG FÜR DIE APP „BAHNLINIENSAMMLER“
+Stand: 14.12.2026
 
+1. Verantwortlicher
+Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:
+
+Siehe Google-Play-Eintrag
+
+2. Allgemeine Hinweise zur Datenverarbeitung
+Der Schutz Ihrer personenbezogenen Daten ist uns ein wichtiges Anliegen. Die App „Bahnliniensammler“ (Android und iOS) funktioniert grundsätzlich ohne Registrierung und ohne Benutzerkonto. Nachfolgend informieren wir Sie darüber, welche Daten bei der Nutzung der App verarbeitet werden, zu welchem Zweck dies geschieht und welche Rechte Ihnen zustehen.
+
+
+3. Datenerfassung und -speicherung auf Ihrem Gerät (Lokal)
+Alle von Ihnen in der App erfassten Daten – insbesondere gesammelte Bahnlinien, Fahrtenstatistiken, erreichte Level/Erfahrungspunkte (XP), App-Einstellungen sowie von Ihnen erstellte Backups – werden lokal in einer Datenbank auf Ihrem Endgerät gespeichert.
+
+Ein Zugriff auf den Gerätespeicher erfolgt ausschließlich zur Bereitstellung der von Ihnen genutzten App-Funktionen (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. b DSGVO). Über die Export- und Teilen-Funktion können Sie Sicherungsdateien selbstständig lokal sichern oder über von Ihnen gewählte Dienste weitergeben.
+
+
+4. Berechtigungen des Endgeräts
+Je nach Nutzung fordert die App folgende Systemberechtigungen an:
+
+a) Standortzugriff (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION bzw. iOS-Standortfreigabe)
+Wenn Sie der App den Zugriff auf Ihren Standort im Vordergrund erlauben, wird dieser ausschließlich lokal auf Ihrem Gerät verwendet, um z. B. Ihre aktuelle Position auf der Karte anzuzeigen oder nahegelegene Bahnhöfe und Bahnlinien zu ermitteln. Ihre Standortdaten werden nicht an eigene Server übermittelt und nicht dauerhaft gespeichert.
+Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG), die Sie jederzeit in den Systemeinstellungen Ihres Geräts widerrufen können.
+
+b) Internetzugriff (INTERNET)
+Erforderlich für das Nachladen von Online-Kartenmaterial sowie für optionale Online-Funktionen (Zugnummernabfrage, Gruppen-/Freundesfunktionen).
+
+c) Vibration (VIBRATE)
+Wird ausschließlich lokal für haptisches Feedback (z. B. beim Sammeln einer Bahnlinie) genutzt. Hierbei werden keine personenbezogenen Daten verarbeitet.
+
+
+5. Nutzung externer Dienste und Schnittstellen
+
+a) Kartenmaterial (OpenFreeMap / MapLibre)
+Zur Darstellung der interaktiven Karte lädt die App (sofern Online-Karten genutzt werden) Kartenkacheln und Schriftarten von den Servern von OpenFreeMap (tiles.openfreemap.org) nach. Hierbei werden technisch bedingt Ihre IP-Adresse, der Zeitpunkt des Abrufs sowie die angeforderten Kartenausschnitte an OpenFreeMap übermittelt.
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der Kartenfunktion) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer funktionsfähigen Kartendarstellung).
+
+b) Optionale Live-Abfrage für Zugnummern (v6.db.transport.rest)
+Wenn Sie eine in den lokalen Fahrplandaten nicht enthaltene Zugnummer oder einen Ersatzzug suchen und die optionale Online-Abfrage nutzen, sendet die App ausschließlich die von Ihnen eingegebene Zugnummer (z. B. „ICE 2811“) per verschlüsselter HTTPS-Verbindung an die öffentliche Schnittstelle „https://v6.db.transport.rest/trips“. Dabei wird technisch bedingt Ihre IP-Adresse an den Betreiber dieser Schnittstelle übermittelt. Es werden keine weiteren Nutzer- oder Profildaten übertragen.
+Rechtsgrundlage ist Ihre ausdrückliche Nutzung dieser optionalen Funktion bzw. Einwilligung (Art. 6 Abs. 1 lit. a / lit. b DSGVO).
+
+c) Freunde- und Gruppenfunktionen (bahnliniensammler.app)
+Sofern Sie freiwillig die sozialen Funktionen der App (Freundescodes, Deep Links, Sammlergruppen) nutzen und eine Verbindung zum Synchronisations-Backend unter „https://bahnliniensammler.app/api“ aktiv ist, werden zur Bereitstellung der Gruppen- und Freundeslisten folgende von Ihnen veranlasste Daten übertragen:
+- technisch generierte Nutzer-ID bzw. Freundescode
+- frei gewählter Benutzer-/Anzeigename und Gruppenname
+- Spielstand und Sammelstatistiken (Level, XP, IDs der gesammelten Bahnlinien)
+Es erfolgt keine Verknüpfung mit Klarnamen, E-Mail-Adressen oder Telefonnummern, sofern Sie diese nicht selbst als Anzeigenamen eingeben. Steht kein Server zur Verfügung, arbeitet die App im lokalen Offline-Modus.
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der gewünschten Gruppen- und Vergleichsfunktionen).
+
+
+6. Keine Werbung, kein Tracking, keine Analyse-SDKs
+Die App „Bahnliniensammler“ enthält keine Werbenetzwerke, keine Tracking-Tools (wie z. B. Google Analytics oder Firebase Analytics) und keine automatisierten Absturzberichts-SDKs von Drittanbietern. Es findet kein Profiling und keine Weitergabe Ihrer Daten zu Werbezwecken statt.
+
+
+7. Speicherdauer
+Lokal gespeicherte Daten verbleiben auf Ihrem Gerät, bis Sie diese innerhalb der App löschen oder die App deinstallieren. Sofern Daten über optionale Gruppenfunktionen auf einem Server synchronisiert werden, werden diese gespeichert, solange die Gruppe bzw. das synchronisierte Profil besteht oder bis Sie die Löschung verlangen. Technische Verbindungsdaten (wie IP-Adressen bei API-Abrufen) werden nur so lange verarbeitet, wie es für die Auslieferung der Anfrage bzw. zur Gewährleistung der Systemsicherheit technisch erforderlich ist.
+
+
+8. Ihre Rechte als betroffene Person
+Nach der DSGVO stehen Ihnen folgende Rechte gegenüber dem Verantwortlichen zu:
+- Recht auf Auskunft über Ihre verarbeiteten personenbezogenen Daten (Art. 15 DSGVO)
+- Recht auf Berichtigung unrichtiger Daten (Art. 16 DSGVO)
+- Recht auf Löschung („Recht auf Vergessenwerden“, Art. 17 DSGVO)
+- Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)
+- Recht auf Datenübertragbarkeit (Art. 20 DSGVO)
+- Recht auf Widerspruch gegen eine Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21 DSGVO)
+- Recht auf Widerruf erteilter Einwilligungen mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)
+
+Zur Ausübung dieser Rechte genügt eine formlose Mitteilung per E-Mail an:
+bahnliniensammler.wildlife980@passinbox.com
+
+Zudem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde über die Verarbeitung Ihrer personenbezogenen Daten durch uns zu beschweren (Art. 77 DSGVO).
+
+
+9. Änderungen dieser Datenschutzerklärung
+Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen der App (z. B. bei Einführung neuer Funktionen) abzubilden. Für Ihren erneuten Besuch bzw. die weitere Nutzung gilt dann die jeweils aktuelle Datenschutzerklärung.
