@@ -1,5 +1,6 @@
-DATENSCHUTZERKLÄRUNG FÜR DIE APP „BAHNLINIENSAMMLER“ (TRALINCO)
+DATENSCHUTZERKLÄRUNG FÜR DIE APP TRALINCO
 Stand: 28.12.2026
+English version see below
 
 1. Verantwortlicher
 Verantwortlich für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:
@@ -82,3 +83,89 @@ Zudem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde über di
 
 9. Änderungen dieser Datenschutzerklärung
 Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen der App (z. B. bei Einführung neuer Funktionen) abzubilden. Für Ihren erneuten Besuch bzw. die weitere Nutzung gilt dann die jeweils aktuelle Datenschutzerklärung.
+
+
+############## English VERSION #####################
+PRIVACY POLICY FOR THE APP "BAHNLINIENSAMMLER" (TRALINCO)
+Last updated: December 28, 2026
+
+1. Controller
+The party responsible for data processing within the meaning of the EU General Data Protection Regulation (GDPR) is:
+
+* **Developer:** Ende (full provider details available in the [Google Play Store listing](https://play.google.com/store/apps/details?id=com.endition.bahnliniensammler))
+* **Contact:** bahnliniensammler.wildlife980@passinbox.com
+
+
+2. General Information on Data Processing
+Protecting your personal data is important to us. The "Bahnliniensammler" (Tralinco) app for Android and iOS works without registration and without a user account. Below, we inform you about what data is processed when using the app, for what purposes, and what rights you have.
+
+
+3. Data Collection and Storage on Your Device (Local)
+All data you enter in the app—in particular collected train lines, partial sections, wishlist entries, delay and cancellation logs, travel statistics, levels/experience points (XP), app settings, and manual or optional weekly local backups—is stored locally in a database on your device.
+
+Access to device storage occurs solely to provide the app features you choose to use (§ 25 (2) no. 2 TDDDG, Art. 6 (1) (b) GDPR). Using the export, backup, and share features, you can independently save backup files or share progress cards locally or via services of your choice.
+
+
+4. Device Permissions
+Depending on your usage, the app requests the following system permissions:
+
+a) Location Access (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION or iOS Location Permission)
+If you grant foreground location access, it is used exclusively locally on your device to identify nearby train stations and lines. Your location data is not transmitted to our servers and is not permanently stored.
+The legal basis is your consent (Art. 6 (1) (a) GDPR, § 25 (1) TDDDG), which you may withdraw at any time in your device's system settings.
+
+b) Internet Access (INTERNET)
+Required for loading online basemap tiles and for the optional friends synchronization via Cloud Firestore. Train-number lookup works completely offline.
+
+c) Camera (optional, for QR codes)
+If you choose to scan friend QR codes, the app accesses your camera exclusively locally in the foreground to decode the QR code. No images or videos are stored or transmitted to any server.
+The legal basis is your consent (Art. 6 (1) (a) GDPR, § 25 (1) TDDDG).
+
+d) Vibration (VIBRATE)
+Used exclusively locally for haptic feedback (e.g., when collecting a train line). No personal data is processed.
+
+
+5. Third-Party Services and Interfaces
+
+a) Map Tiles (OpenFreeMap / MapLibre)
+To display the interactive background map, the app (when online maps are used) downloads vector tiles and fonts from OpenFreeMap servers (tiles.openfreemap.org). For technical reasons, your IP address, the time of the request, and the requested map tiles are transmitted to OpenFreeMap. The underlying rail network and timetable catalog data are bundled offline inside the app.
+The legal basis is Art. 6 (1) (b) GDPR (provision of the map feature) and Art. 6 (1) (f) GDPR (legitimate interest in a functioning map display).
+
+b) Optional Friends Feature (Google Firebase / Cloud Firestore)
+If you voluntarily use the app's friends feature (friend codes, QR codes, deep links, friend comparison), the app uses Google Firebase Authentication (anonymous sign-in) and Google Cloud Firestore (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland; potential data transfer to Google LLC, USA, based on the EU–U.S. Data Privacy Framework or EU Standard Contractual Clauses).
+
+The following data initiated by you is processed and stored:
+- technically generated anonymous user ID (Firebase Auth UID)
+- rotatable 16-character friend code
+- freely chosen display name / username
+- collection statistics and progress (level, XP, badge count, and—once mutually approved—the IDs of collected train lines for map comparison)
+
+This data is not linked to your real name, email address, or phone number unless you enter them yourself as your display name. Communication is encrypted via HTTPS. Without using the friends feature, the app operates entirely offline.
+The legal basis is Art. 6 (1) (b) GDPR (provision of the requested friends and comparison features).
+
+
+6. No Advertising, No Tracking, No Analytics SDKs
+The "Bahnliniensammler" (Tralinco) app currently contains no active advertising networks, no tracking tools (such as Google Analytics or Firebase Analytics), and no automated third-party crash-reporting SDKs. No profiling takes place, and your data is not shared for advertising purposes.
+
+
+7. Storage Duration
+Locally stored data remains on your device until you delete it within the app or uninstall the app. Data stored in Cloud Firestore via the optional friends feature remains stored until you disconnect friends or request deletion via email. Technical connection data (such as IP addresses during server requests) is processed only for as long as technically necessary to fulfill the request or ensure system security.
+
+
+8. Your Rights as a Data Subject
+Under the GDPR, you have the following rights with respect to the controller:
+- Right of access to your personal data (Art. 15 GDPR)
+- Right to rectification of inaccurate data (Art. 16 GDPR)
+- Right to erasure ("right to be forgotten", Art. 17 GDPR)
+- Right to restriction of processing (Art. 18 GDPR)
+- Right to data portability (Art. 20 GDPR)
+- Right to object to processing based on Art. 6 (1) (f) GDPR (Art. 21 GDPR)
+- Right to withdraw consent at any time with effect for the future (Art. 7 (3) GDPR)
+
+To exercise these rights, an informal email is sufficient:
+bahnliniensammler.wildlife980@passinbox.com
+
+You also have the right to lodge a complaint with a data protection supervisory authority regarding our processing of your personal data (Art. 77 GDPR).
+
+
+9. Changes to This Privacy Policy
+We reserve the right to update this privacy policy so that it always complies with current legal requirements or reflects changes to the app (e.g., when introducing new features). The current version applies to any continued use.
