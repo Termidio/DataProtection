@@ -1,68 +1,90 @@
-# Datenschutzerklärung – Dishlist
+# Datenschutzerklärung – Moompf
 
-**Letzte Aktualisierung: 18. Juli 2026**
+**Letzte Aktualisierung: 28. Dezember 2026**
 
-Diese Datenschutzerklärung beschreibt, wie deine Daten verarbeitet werden, wenn du die mobile App **Dishlist** (nachfolgend „App“) nutzt.
+Diese Datenschutzerklärung beschreibt, wie deine Daten verarbeitet werden, wenn du die mobile App **Moompf** (ehemals *Dishlist*, nachfolgend „App“) für Android oder iOS nutzt.
 
 ---
 
 ## 1. Verantwortlicher
 Verantwortlich für die Datenverarbeitung in dieser App ist:
-* **Entwickler:** Jump889
+* **Entwickler:** Jump889 (Details unter App-Support: https://play.google.com/store/apps/details?id=com.endition.dishlist&hl=de)
 * **Kontakt:** dishllist.backlight717@passinbox.com
 
 ---
 
 ## 2. Grundsätze der Datenverarbeitung
-* **Keine Registrierung mit Klarnamen:** Du kannst die App ohne die Angabe von persönlichen Daten wie Name, E-Mail-Adresse oder Telefonnummer nutzen.
-* **Keine Werbe-Tracker:** In dieser App ist keine kommerzielle Werbung und kein Tracking-Netzwerk integriert.
-* **Synchronisation:** Um die Synchronisation von Rezepten in einer kleinen Gruppe (z. B. Familie/WG mit bis zu 4 Mitgliedern) zu ermöglichen, werden Online-Dienste von Google Firebase genutzt.
+* **Keine Registrierung mit Klarnamen:** Du kannst die App ohne Angabe persönlicher Daten wie Name, E-Mail-Adresse oder Telefonnummer nutzen.
+* **Keine Werbe- oder Analyse-Tracker:** In dieser App sind weder kommerzielle Werbung noch Werbe- oder Tracking-Netzwerke integriert.
+* **Optionale Gruppen-Synchronisation:** Um Rezepte, Gerichtsvorschläge und Abstimmungen in einer kleinen Gruppe (z. B. Familie oder WG mit bis zu 4 Mitgliedern) zu teilen, werden Online-Dienste von Google Firebase genutzt.
 
 ---
 
 ## 3. Erhobene und verarbeitete Daten
 
 ### 3.1 Lokale Daten (auf deinem Gerät)
-* Rezepte (Titel, Zutaten, Bilder, Zubereitungsschritte)
-* Filter- und Sortiereinstellungen (z. B. zuletzt gekocht, Favoriten)
-* Diese Daten werden primär lokal in einer geschützten App-Datenbank auf deinem Gerät gespeichert.
+* **Rezepte & Inhalte:** Titel, Beschreibungen, Rezept-Links (URLs), Vorschaubild-URLs, Notizen, Tags, Bewertungen/Favoriten sowie Kochhistorie (z. B. zuletzt gekocht).
+* **App-Einstellungen:** Gewählte Sprache, Sortier- und Filtereinstellungen, Randomizer-Abklingzeit sowie der Verlauf zuletzt genutzter Gruppen-IDs.
+* **Lokale Backups (optional):** Wenn du manuelle JSON-Exporte erstellst oder automatische Backups aktivierst, werden Sicherungsdateien ausschließlich lokal im geschützten App-Speicher deines Geräts abgelegt bzw. von dir manuell geteilt.
 
-### 3.2 Online-Synchronisationsdaten (Google Firebase)
-Wenn du die Synchronisationsfunktion nutzt, werden folgende Daten verarbeitet und an die Server von Google Firebase (Google LLC, USA) übertragen:
-1. **Pseudonyme Benutzer-ID:** Bei der Nutzung der App wird automatisch ein anonymer Account erstellt (Firebase Anonymous Authentication). Hierbei wird eine zufällige ID generiert, die keine Rückschlüsse auf deine reale Identität zulässt.
-2. **Rezeptdaten:** Die von dir eingetragenen Rezepte (Texte, ggf. hochgeladene Bilder) werden in der Firebase Cloud Firestore Datenbank gespeichert, damit deine Gruppenmitglieder darauf zugreifen können.
+Diese Daten werden primär lokal in einer geschützten App-Datenbank (SQLite/Room) auf deinem Gerät gespeichert.
+
+### 3.2 Online-Synchronisation & Cloud-Daten (Google Firebase)
+Wenn du die Synchronisationsfunktion nutzt, werden folgende Daten verarbeitet und an Server von **Google Firebase** (Google Ireland Limited / Google LLC, USA) übertragen:
+1. **Pseudonyme Benutzer-ID (Firebase Anonymous Authentication):** Bei der Nutzung der App wird automatisch ein anonymer Account erstellt. Hierbei wird eine zufällige Benutzer-ID generiert, die keine Rückschlüsse auf deine reale Identität zulässt. Auf Android kann im Rahmen der Authentifizierung Google reCAPTCHA zur Missbrauchsprävention eingesetzt werden.
+2. **Gruppen-, Rezept- und Vorschlagsdaten (Firebase Cloud Firestore):**
+   * **Gruppen (`groups`):** Gruppen-ID, Erstellungszeitpunkt sowie die Liste der anonymen Mitglieds-IDs (maximal 4 Mitglieder).
+   * **Rezepte (`recipes`):** Die von dir gespeicherten Rezeptdaten (Titel, Beschreibung, URLs, Vorschaubild-URLs, Notizen, Tags, Kochdaten).
+   * **Gerichtsvorschläge & Abstimmungen (`proposals`):** Vorgeschlagene Rezepte, Zieldatum, anonyme Benutzer-ID des Vorschlagenden sowie anonyme Abstimmungen innerhalb der Gruppe.
+
+### 3.3 Push-Benachrichtigungen (FCM & APNs)
+Um Gruppenmitglieder über neue Gerichtsvorschläge und Abstimmungen zu informieren, nutzt die App **Firebase Cloud Functions** und **Firebase Cloud Messaging (FCM)** sowie auf iOS den **Apple Push Notification service (APNs)**:
+* Dein Gerät abonniert hierzu das jeweilige Gruppen-Topic (`group_<Gruppen-ID>`).
+* Zur Zustellung wird ein gerätespezifischer Push-Token von Google bzw. Apple verarbeitet. Dieser Token wird nicht mit Klarnamen verknüpft.
+* In der Benachrichtigung werden Rezepttitel, ggf. das Zieldatum sowie die anonyme Benutzer-ID des Absenders (zum Ausblenden eigener Benachrichtigungen) übermittelt.
+* Du kannst Push-Benachrichtigungen jederzeit in den Systemeinstellungen deines Geräts deaktivieren.
+
+### 3.4 Abruf externer Rezept-Webseiten (Link-Vorschau)
+Wenn du eine Rezept-URL importierst oder Rezeptinformationen abrufst, verbindet sich die App direkt von deinem Gerät aus mit der angegebenen externen Webseite, um Metadaten (Titel, Beschreibung und Vorschaubild-URL über OpenGraph/JSON-LD) auszulesen und das Vorschaubild zu laden.
+* Aus technischen Gründen wird dabei deine IP-Adresse an den Betreiber der jeweiligen Webseite übermittelt.
+* Für die Datenverarbeitung auf diesen externen Webseiten gelten die Datenschutzbestimmungen der jeweiligen Anbieter.
 
 ---
 
 ## 4. Zweck und Rechtsgrundlage der Verarbeitung
-* **Vertragserfüllung & App-Funktionalität (Art. 6 Abs. 1 lit. b DSGVO):** Die Speicherung und Synchronisation der Rezepte erfolgt ausschließlich zur Erbringung der Kernfunktion der App (gemeinsame Rezeptverwaltung).
+* **Bereitstellung der App-Funktionen (Art. 6 Abs. 1 lit. b DSGVO):** Die lokale Speicherung, die Synchronisation von Rezepten, Vorschlägen und Abstimmungen sowie der Abruf von Link-Vorschauen erfolgen ausschließlich zur Erbringung der Kernfunktionen der App.
+* **Einwilligung (Art. 6 Abs. 1 lit. a DSGVO):** Der Versand von Push-Benachrichtigungen sowie der Kamerazugriff zum Scannen von QR-Codes auf iOS erfolgen nur mit deiner Einwilligung über die jeweiligen Systemabfragen.
 
 ---
 
 ## 5. Empfänger der Daten & Drittlandübermittlung
-* Die Rezeptdaten und die anonyme Benutzer-ID werden an Server von **Google Firebase** übertragen. 
-* Google verarbeitet die Daten in unserem Auftrag (Auftragsverarbeitung). Da Server von Google auch in den USA stehen können, werden geeignete Garantien (wie die EU-Standardvertragsklauseln) vereinbart, um ein angemessenes Datenschutzniveau zu gewährleisten.
+* **Google Ireland Limited / Google LLC (Firebase, FCM, Google Play Services Code Scanner):** Verarbeitung im Rahmen der Gruppen-Synchronisation, Authentifizierung und Push-Benachrichtigungen.
+* **Apple Inc. (APNs, nur iOS):** Technische Zustellung von Push-Benachrichtigungen auf iOS-Geräten.
+* Da Server von Google und Apple auch in den USA stehen können, stützt sich eine etwaige Drittlandübermittlung auf geeignete Garantien (z. B. EU-Standardvertragsklauseln bzw. das EU-U.S. Data Privacy Framework).
 
 ---
 
-## 6. Speicherdauer
-* **Lokale Daten:** Bleiben auf deinem Gerät gespeichert, bis du die App deinstallierst oder die Daten in den Systemeinstellungen deines Betriebssystems manuell löschst.
-* **Synchronisierte Daten:** Bleiben in der Online-Datenbank gespeichert, solange die Gruppe existiert oder bis du die Rezepte in der App löschst.
+## 6. Speicherdauer & automatische Löschung
+* **Lokale Daten & Backups:** Bleiben auf deinem Gerät gespeichert, bis du sie in der App löschst, die App-Daten in den Systemeinstellungen entfernst oder die App deinstallierst.
+* **Synchronisierte Cloud-Daten:** Bleiben in Cloud Firestore gespeichert, solange du sie in der App nicht löschst oder die Gruppe aktiv genutzt wird.
+* **Automatische Bereinigung inaktiver Gruppen:** Eine automatisierte Funktion löscht einmal monatlich alle Gruppen einschließlich sämtlicher zugehöriger Rezepte und Vorschläge, die älter als **365 Tage** sind und in den letzten **365 Tagen** keinerlei Aktivität (weder Rezepte noch Vorschläge) aufwiesen.
 
 ---
 
 ## 7. Deine Rechte (DSGVO)
 Du hast das Recht:
-* Auskunft über deine verarbeiteten Daten zu verlangen.
-* Die Berichtigung oder Löschung deiner Daten zu fordern.
-* Die Einschränkung der Verarbeitung zu verlangen.
-* Der Verarbeitung deiner Daten zu widersprechen.
+* Auskunft über deine verarbeiteten Daten zu verlangen (Art. 15 DSGVO),
+* die Berichtigung oder Löschung deiner Daten zu fordern (Art. 16, 17 DSGVO),
+* die Einschränkung der Verarbeitung zu verlangen (Art. 18 DSGVO),
+* der Verarbeitung deiner Daten zu widersprechen (Art. 21 DSGVO) sowie erteilte Einwilligungen jederzeit zu widerrufen (Art. 7 Abs. 3 DSGVO),
+* dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO).
 
-Da wir keine E-Mail-Adressen oder Namen erheben, ist uns eine Zuordnung von Daten im Cloud-Speicher zu deiner Person in der Regel nur möglich, wenn du uns deine in der App generierte anonyme Benutzer-ID mitteilst.
+Da wir keine Namen oder E-Mail-Adressen erheben, ist eine Zuordnung von Daten im Cloud-Speicher zu deiner Person in der Regel nur möglich, wenn du uns deine Gruppen-ID bzw. die anonyme Benutzer-ID mitteilst.
 
 ---
 
 ## 8. App-Berechtigungen
-Die App benötigt folgende Berechtigungen auf deinem Gerät:
-* **Internetzugriff:** Erforderlich, um Rezepte mit deiner Gruppe über Firebase zu synchronisieren.
-* **Kamera / Galerie-Zugriff (optional):** Nur erforderlich, wenn du Fotos von Rezepten direkt aufnehmen oder aus deiner Galerie hochladen möchtest.
+Die App nutzt folgende Berechtigungen auf deinem Gerät:
+* **Internetzugriff & Netzwerkstatus:** Erforderlich für die Gruppen-Synchronisation über Firebase, den Abruf von Rezept-Vorschauen/Bildern und den Empfang von Push-Benachrichtigungen.
+* **Benachrichtigungen (optional):** Erforderlich, um dich über neue Gerichtsvorschläge und Abstimmungen in deiner Gruppe zu informieren.
+* **QR-Code-Scanner / Kamera (optional):** Nur erforderlich, wenn du einer Gruppe per QR-Code beitreten möchtest. Auf Android wird hierfür der Google Play Services Code Scanner genutzt (ohne eigene Kamera-Berechtigung der App). Auf iOS wird die Kamera ausschließlich lokal zum Auslesen des QR-Codes verwendet; es werden keine Bilder gespeichert oder übertragen.
